@@ -1,0 +1,13 @@
+{
+  "name": "TevoLittleMonsterPlugin",
+  "author": "custom",
+  "version": "0.1.0",
+  "description": "Enables the user to add the Tevo Little Monster 3D printer to Cura and export G-code for it.",
+  "api": 8,
+  "supported_sdk_versions": [
+    "8.0.0",
+    "8.1.0",
+    "8.2.0"
+  ],
+  "i18n-catalog": "cura"
+}

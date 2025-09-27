@@ -1,0 +1,23 @@
+{
+    "author": {
+        "author_id": "custom",
+        "display_name": "custom",
+        "email": "custom@example.com",
+        "website": "https://github.com/tu-usuario/TevoLittleMonsterPlugin"
+    },
+    "description": "Enables the user to add the Tevo Little Monster 3D printer to Cura and export G-code for it.",
+    "display_name": "Tevo Little Monster Plugin",
+    "package_id": "TevoLittleMonsterPlugin",
+    "package_type": "plugin",
+    "package_version": "0.1.0",
+    "sdk_version": 8,
+    "tags": [
+        "Tevo",
+        "LittleMonster",
+        "plugin",
+        "FDM",
+        "3DPrinter",
+        "extension"
+    ],
+    "website": "https://github.com/tu-usuario/TevoLittleMonsterPlugin"
+}
